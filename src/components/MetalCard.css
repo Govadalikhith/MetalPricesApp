@@ -1,0 +1,25 @@
+.card {
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+  background: #fff;
+  border: 1px solid #ddd;
+  text-align: center;
+  cursor: pointer;
+}
+
+.card:hover {
+  border-color: #6b8e23;
+}
+
+.error {
+  color: red;
+}
+
+button {
+  margin-top: 5px;
+  background: #6b8e23;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+}
